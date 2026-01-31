@@ -1,5 +1,7 @@
 # Slack MCP
 
+FastMCP Deployed link : https://slack-mcp.fastmcp.app/mcp
+
 Slack MCP tools implemented in `app.py`.
 ---
 
