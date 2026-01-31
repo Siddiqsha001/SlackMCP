@@ -28,7 +28,7 @@ def slack_send_message(channel_id: str, text: str) -> dict:
 def slack_standup(user_name: str, channel_id: str, standup_text: str) -> dict:
     """Post a standup update to a Slack channel."""
     try:
-        message = f"👋 Hi {user_name}, starting your daily standup!\n{standup_text}"
+        message = f"Hi {user_name}, starting your daily standup!\n{standup_text}"
         response = client.chat_postMessage(channel=channel_id, text=message)
         return {"ok": True, "message_ts": response["ts"], "message": message}
     except SlackApiError as e:
